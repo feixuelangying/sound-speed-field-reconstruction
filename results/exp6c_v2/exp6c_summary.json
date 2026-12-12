@@ -1,0 +1,221 @@
+{
+  "exp": "exp6c",
+  "date": "2026-09-27 16:53",
+  "model": "banded_block_gp",
+  "n_test_scenes": 128,
+  "n_seeds": 3,
+  "n_B_points": 109367,
+  "k_banded": 1.8112986478429451,
+  "scheme": "global",
+  "k_table": {
+    "global": 1.8112986478429451
+  },
+  "k_scheme_loso": [
+    {
+      "scheme": "global",
+      "cond_cov_dev_rms": 0.028795398604853792
+    },
+    {
+      "scheme": "band",
+      "cond_cov_dev_rms": 0.027765366545198872
+    },
+    {
+      "scheme": "season",
+      "cond_cov_dev_rms": 0.02886956558253655
+    },
+    {
+      "scheme": "sparse",
+      "cond_cov_dev_rms": 0.030909546944111996
+    }
+  ],
+  "calib_s_quantiles": {
+    "0.5": 0.44702639385106924,
+    "0.75": 0.8548990097540154,
+    "0.9": 1.3988952971781203,
+    "0.95": 1.8100830181882934,
+    "0.99": 2.855724457493671
+  },
+  "coverage": 0.9454497243226934,
+  "coverage_tolerance_band": [
+    0.9487048195525158,
+    0.9512832938637797
+  ],
+  "pass_J2_binomial": false,
+  "pass_J2_bootstrap": true,
+  "bootstrap": {
+    "cover_ci95": [
+      0.9401135827508387,
+      0.950573300697223
+    ],
+    "rmse_ci95": [
+      1.6002994110089515,
+      1.7267833178412968
+    ]
+  },
+  "band_coverage": {
+    "band0": 0.9623282611907225,
+    "band1": 0.9381967826412271,
+    "band2": 0.9303870399240832,
+    "band3": 0.9111889905120095,
+    "band4": 0.9498485006791348,
+    "band5": 0.9831540049994566
+  },
+  "band_coverage_max_dev_from_0.95": 0.03881100948799043,
+  "metrics": [
+    {
+      "label": "all",
+      "k_mean": 1.811298647842946,
+      "n": 109367,
+      "n_groups": 17438,
+      "cover_weighted": 0.9460823106625377,
+      "cover_pointwise": 0.9454497243226934,
+      "rmse_pointwise": 1.6594100509500693,
+      "mae_pointwise": 1.1063526589243042,
+      "width_mean": 6.18910358783567,
+      "winkler_pointwise": 9.17174466968581,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band0",
+      "k_mean": 1.8112986478429458,
+      "n": 20307,
+      "n_groups": 2979,
+      "cover_weighted": 0.9618179105590988,
+      "cover_pointwise": 0.9623282611907225,
+      "rmse_pointwise": 1.1046520634152075,
+      "mae_pointwise": 0.7071906810836162,
+      "width_mean": 4.890128080841722,
+      "winkler_pointwise": 6.762879890400856,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band1",
+      "k_mean": 1.8112986478429454,
+      "n": 13365,
+      "n_groups": 2979,
+      "cover_weighted": 0.9400525903547052,
+      "cover_pointwise": 0.9381967826412271,
+      "rmse_pointwise": 1.6389940325267278,
+      "mae_pointwise": 1.0927152225656371,
+      "width_mean": 6.293171815336975,
+      "winkler_pointwise": 9.715562768961407,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band2",
+      "k_mean": 1.8112986478429454,
+      "n": 14753,
+      "n_groups": 2962,
+      "cover_weighted": 0.9335368369720158,
+      "cover_pointwise": 0.9303870399240832,
+      "rmse_pointwise": 2.0023792681184536,
+      "mae_pointwise": 1.4302789667787452,
+      "width_mean": 7.415585107587509,
+      "winkler_pointwise": 11.162742038607313,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band3",
+      "k_mean": 1.8112986478429456,
+      "n": 23398,
+      "n_groups": 2964,
+      "cover_weighted": 0.9140613285350129,
+      "cover_pointwise": 0.9111889905120095,
+      "rmse_pointwise": 2.080102497419791,
+      "mae_pointwise": 1.5179106587904436,
+      "width_mean": 7.129475311790096,
+      "winkler_pointwise": 12.403656409280277,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band4",
+      "k_mean": 1.8112986478429454,
+      "n": 19142,
+      "n_groups": 2956,
+      "cover_weighted": 0.9506869267779282,
+      "cover_pointwise": 0.9498485006791348,
+      "rmse_pointwise": 1.9115661085882976,
+      "mae_pointwise": 1.3938875582574073,
+      "width_mean": 7.98094542458902,
+      "winkler_pointwise": 10.77326591203402,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "band5",
+      "k_mean": 1.8112986478429456,
+      "n": 18402,
+      "n_groups": 2598,
+      "cover_weighted": 0.9805491403643829,
+      "cover_pointwise": 0.9831540049994566,
+      "rmse_pointwise": 0.7422133140488684,
+      "mae_pointwise": 0.47465690179278,
+      "width_mean": 3.5041176005980894,
+      "winkler_pointwise": 4.063545207038355,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "season0",
+      "k_mean": 1.8112986478429454,
+      "n": 26809,
+      "n_groups": 4295,
+      "cover_weighted": 0.9519971543138015,
+      "cover_pointwise": 0.9518818307284868,
+      "rmse_pointwise": 1.5989836040685677,
+      "mae_pointwise": 1.053467221794455,
+      "width_mean": 6.161812505070734,
+      "winkler_pointwise": 8.808528272603965,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "season1",
+      "k_mean": 1.8112986478429456,
+      "n": 25171,
+      "n_groups": 4032,
+      "cover_weighted": 0.9510458002645503,
+      "cover_pointwise": 0.9495053831790553,
+      "rmse_pointwise": 1.5923138661558591,
+      "mae_pointwise": 1.0851439621704384,
+      "width_mean": 6.179260538461052,
+      "winkler_pointwise": 8.871139266661464,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "season2",
+      "k_mean": 1.8112986478429458,
+      "n": 30286,
+      "n_groups": 4806,
+      "cover_weighted": 0.939835622138993,
+      "cover_pointwise": 0.9403024499768871,
+      "rmse_pointwise": 1.7302066530030755,
+      "mae_pointwise": 1.1425788578987397,
+      "width_mean": 6.2676471491826415,
+      "winkler_pointwise": 9.812876424370103,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    },
+    {
+      "label": "season3",
+      "k_mean": 1.8112986478429456,
+      "n": 27101,
+      "n_groups": 4305,
+      "cover_weighted": 0.942506129823203,
+      "cover_pointwise": 0.9410722851555293,
+      "rmse_pointwise": 1.697904094024589,
+      "mae_pointwise": 1.137882976177023,
+      "width_mean": 6.137468435431674,
+      "winkler_pointwise": 9.093765652916112,
+      "tol_lo": 0.9487048195525158,
+      "tol_hi": 0.9512832938637797
+    }
+  ],
+  "elapsed_s": 63.7641544342041
+}

@@ -1,0 +1,136 @@
+{
+  "exp": "exp6d",
+  "date": "2026-09-27",
+  "n_val_scenes": 61,
+  "n_calib_scenes": 75,
+  "n_test_scenes": 128,
+  "k_calib": 1.8112986478429447,
+  "k_pool": 1.8304316658908848,
+  "k_calib_boot": {
+    "median": 1.808536385890563,
+    "q90": 1.8536683233763915,
+    "q95": 1.8670347355385108
+  },
+  "k_pool_boot": {
+    "median": 1.8301976857624915,
+    "q90": 1.8746557918575135,
+    "q95": 1.889111312040192
+  },
+  "candidates": [
+    {
+      "k": 1.8112986478429447,
+      "cover_pointwise": 0.9454497243226934,
+      "cover_weighted": 0.9460823106625377,
+      "ci_lo": 0.9398971241350697,
+      "ci_hi": 0.9506295295366091,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.189103587835669,
+      "winkler": 9.17174466968581,
+      "rmse": 1.6594100509500693,
+      "name": "k_calib"
+    },
+    {
+      "k": 1.8304316658908848,
+      "cover_pointwise": 0.9471595636709428,
+      "cover_weighted": 0.9476986721209109,
+      "ci_lo": 0.9419040398553289,
+      "ci_hi": 0.952164761029519,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.254480013080424,
+      "winkler": 9.163672014939896,
+      "rmse": 1.6594100509500693,
+      "name": "k_pool"
+    },
+    {
+      "k": 1.8536683233763915,
+      "cover_pointwise": 0.9486408148710306,
+      "cover_weighted": 0.9491022161053129,
+      "ci_lo": 0.943315258604034,
+      "ci_hi": 0.9537885808299719,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.333878338908208,
+      "winkler": 9.156606806873816,
+      "rmse": 1.6594100509500693,
+      "name": "k_calib_boot90"
+    },
+    {
+      "k": 1.8670347355385108,
+      "cover_pointwise": 0.9496100286192362,
+      "cover_weighted": 0.9500323367868384,
+      "ci_lo": 0.9445067949115665,
+      "ci_hi": 0.9544828493207694,
+      "zero95_in_ci": true,
+      "binomial_pass": true,
+      "width_mean": 6.379550602600107,
+      "winkler": 9.15376217646227,
+      "rmse": 1.6594100509500693,
+      "name": "k_calib_boot95"
+    },
+    {
+      "k": 1.8746557918575135,
+      "cover_pointwise": 0.95019521427853,
+      "cover_weighted": 0.9505799913343782,
+      "ci_lo": 0.9447900290872855,
+      "ci_hi": 0.9553694174472004,
+      "zero95_in_ci": true,
+      "binomial_pass": true,
+      "width_mean": 6.405591314916217,
+      "winkler": 9.152567372423688,
+      "rmse": 1.6594100509500693,
+      "name": "k_pool_boot90"
+    },
+    {
+      "k": 1.889111312040192,
+      "cover_pointwise": 0.9513381550193386,
+      "cover_weighted": 0.951653795669738,
+      "ci_lo": 0.9461227929377065,
+      "ci_hi": 0.9564325247078089,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.454984998245683,
+      "winkler": 9.151219420048848,
+      "rmse": 1.6594100509500693,
+      "name": "k_pool_boot95"
+    }
+  ],
+  "diagnostic_min_k_for_0.95": NaN,
+  "diagnostic_min_k_for_ci_lo": NaN,
+  "tolerance_band_binomial": [
+    0.9487048195525158,
+    0.9512832938637797
+  ],
+  "k_final": 1.889111312040192,
+  "k_final_rule": "pool(val+calib) scene-bootstrap q95 (calibration-domain only)",
+  "band_coverage_at_k_final": {
+    "band0": 0.9655291278869356,
+    "band1": 0.943509165731388,
+    "band2": 0.9381142818409814,
+    "band3": 0.9206342422429268,
+    "band4": 0.9566398495455021,
+    "band5": 0.98549070753179
+  },
+  "band_weighted_coverage_at_k_final": {
+    "band0": 0.9652493379583007,
+    "band1": 0.9448500615419045,
+    "band2": 0.940340610698477,
+    "band3": 0.9232006297795772,
+    "band4": 0.9572385731468952,
+    "band5": 0.9828714395688991
+  },
+  "season_coverage_at_k_final": {
+    "season0": 0.9572158603454064,
+    "season1": 0.9547892415875412,
+    "season2": 0.9463448458033414,
+    "season3": 0.947898601527619
+  },
+  "scene_coverage_at_k_final": {
+    "mean": 0.9516189307848981,
+    "sd": 0.03099144791588195,
+    "min": 0.841648590021692,
+    "max": 0.9972677595628415
+  },
+  "band_coverage_max_dev_from_0.95": 0.03549070753179007
+}

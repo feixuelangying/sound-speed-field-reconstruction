@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/data/
+/results/cache/
+/results/exp9_legacy7/
+/results/exp10_legacy_partial/
+/weights/*
+!/weights/exp3/
+/weights/exp3/*
+!/weights/exp3/meanet_final.pt
+!/weights/exp3/meanet_final.json
+/logs/
+/figures/

@@ -1,0 +1,11 @@
+{
+ "scheme": "global",
+ "k_global": 1.889111312040192,
+ "k_table": {
+  "global": 1.889111312040192
+ },
+ "model": "banded_block_gp",
+ "source": "exp6d_v2 pool(val+calib) scene-bootstrap q95 (sigma2 moment-anchored)",
+ "date": "2026-09-27",
+ "note": "EXP-11/12 起主口径：GP sigma2 由 type-II ML 改为矩估计锚定（=跨场景池化残差方差），见 framework v1.4。v1 口径（k=1.3484565）备份于 k_main_v1.json"
+}

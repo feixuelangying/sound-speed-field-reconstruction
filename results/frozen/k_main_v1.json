@@ -1,0 +1,10 @@
+{
+ "scheme": "global",
+ "k_global": 1.3484565427414388,
+ "k_table": {
+  "global": 1.3484565427414388
+ },
+ "model": "banded_block_gp",
+ "source": "exp6d pool(val+calib) scene-bootstrap q95",
+ "date": "2026-09-27"
+}

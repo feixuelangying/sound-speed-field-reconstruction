@@ -1,0 +1,6 @@
+{
+ "fitted_nugget_var": 0.0016240539225165543,
+ "median_u_obs_sq": 0.0003486746496103429,
+ "ratio_nugget_over_uobs2": 4.657791796253315,
+ "interpretation": "ratio>1: u_obs 评定不足或存在未建模小尺度噪声; ratio<1: u_obs 偏保守"
+}

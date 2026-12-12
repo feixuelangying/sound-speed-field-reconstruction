@@ -1,0 +1,3 @@
+check,ur_share,uextra_share,note
+component_share_of_uc2,0.6617499054912369,0.3382500945087631,u_r 为 GP 内生；u_extra=sqrt(um²+ueq²+urep²)
+near_obs_ur_share,0.5295064743311659,0.4704935256688341,距输入最近 10% B 点（dh<=3km）：u_r 占比应显著低于全体

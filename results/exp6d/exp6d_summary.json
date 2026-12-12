@@ -1,0 +1,136 @@
+{
+  "exp": "exp6d",
+  "date": "2026-09-27",
+  "n_val_scenes": 61,
+  "n_calib_scenes": 75,
+  "n_test_scenes": 128,
+  "k_calib": 1.2404203253760844,
+  "k_pool": 1.2896348135947917,
+  "k_calib_boot": {
+    "median": 1.237236944834592,
+    "q90": 1.293472153711415,
+    "q95": 1.3136707655132938
+  },
+  "k_pool_boot": {
+    "median": 1.2895192282394468,
+    "q90": 1.3362761480442682,
+    "q95": 1.3484565427414388
+  },
+  "candidates": [
+    {
+      "k": 1.2404203253760844,
+      "cover_pointwise": 0.9372205509888724,
+      "cover_weighted": 0.9403803634463688,
+      "ci_lo": 0.9273209815693843,
+      "ci_hi": 0.9462458770973021,
+      "zero95_in_ci": false,
+      "binomial_pass": false,
+      "width_mean": 6.548495774504644,
+      "winkler": 9.83809668043177,
+      "rmse": 1.6783645724391525,
+      "name": "k_calib"
+    },
+    {
+      "k": 1.2896348135947917,
+      "cover_pointwise": 0.9427615277003117,
+      "cover_weighted": 0.9458260057855766,
+      "ci_lo": 0.9335019667268486,
+      "ci_hi": 0.9508746933100175,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.80831163010738,
+      "winkler": 9.853532365930294,
+      "rmse": 1.6783645724391525,
+      "name": "k_pool"
+    },
+    {
+      "k": 1.293472153711415,
+      "cover_pointwise": 0.9430998381595911,
+      "cover_weighted": 0.9461573383797837,
+      "ci_lo": 0.9339084125286713,
+      "ci_hi": 0.9515637819165886,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.828569928867058,
+      "winkler": 9.855804032278769,
+      "rmse": 1.6783645724391525,
+      "name": "k_calib_boot90"
+    },
+    {
+      "k": 1.3136707655132938,
+      "cover_pointwise": 0.9451388444411934,
+      "cover_weighted": 0.9481439002943762,
+      "ci_lo": 0.9360834845483946,
+      "ci_hi": 0.953561763372626,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 6.93520356049137,
+      "winkler": 9.870229417866565,
+      "rmse": 1.6783645724391525,
+      "name": "k_calib_boot95"
+    },
+    {
+      "k": 1.3362761480442682,
+      "cover_pointwise": 0.9476167399672661,
+      "cover_weighted": 0.9506309655796409,
+      "ci_lo": 0.9390542749952987,
+      "ci_hi": 0.9557610241807355,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 7.054543149626419,
+      "winkler": 9.891395051801513,
+      "rmse": 1.6783645724391525,
+      "name": "k_pool_boot90"
+    },
+    {
+      "k": 1.3484565427414388,
+      "cover_pointwise": 0.9486865325006629,
+      "cover_weighted": 0.9516205031158007,
+      "ci_lo": 0.9393672306414629,
+      "ci_hi": 0.9569488558956543,
+      "zero95_in_ci": true,
+      "binomial_pass": false,
+      "width_mean": 7.118846564827262,
+      "winkler": 9.904987246014478,
+      "rmse": 1.6783645724391525,
+      "name": "k_pool_boot95"
+    }
+  ],
+  "diagnostic_min_k_for_0.95": 1.365,
+  "diagnostic_min_k_for_ci_lo": 1.455,
+  "tolerance_band_binomial": [
+    0.9487048195525158,
+    0.9512832938637797
+  ],
+  "k_final": 1.3484565427414388,
+  "k_final_rule": "pool(val+calib) scene-bootstrap q95 (calibration-domain only)",
+  "band_coverage_at_k_final": {
+    "band0": 0.9651351750627862,
+    "band1": 0.9683501683501684,
+    "band2": 0.9541788110892699,
+    "band3": 0.9181981365928712,
+    "band4": 0.9495872949535054,
+    "band5": 0.9496793826757961
+  },
+  "band_weighted_coverage_at_k_final": {
+    "band0": 0.964850248032524,
+    "band1": 0.9694854723807392,
+    "band2": 0.9563404981619027,
+    "band3": 0.9235192682561104,
+    "band4": 0.9484203503232597,
+    "band5": 0.9462856043110084
+  },
+  "season_coverage_at_k_final": {
+    "season0": 0.9571785594389943,
+    "season1": 0.9567756545230622,
+    "season2": 0.9424486561447534,
+    "season3": 0.9397439208885281
+  },
+  "scene_coverage_at_k_final": {
+    "mean": 0.9551536160079537,
+    "sd": 0.033457395577239056,
+    "min": 0.8206055128784455,
+    "max": 0.9974424552429667
+  },
+  "band_coverage_max_dev_from_0.95": 0.03180186340712876
+}

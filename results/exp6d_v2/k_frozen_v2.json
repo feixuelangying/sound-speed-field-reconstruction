@@ -1,0 +1,7 @@
+{
+  "k_final": 1.889111312040192,
+  "rule": "pool(val+calib) scene-bootstrap q95",
+  "n_pool_scenes": 136,
+  "model": "banded_block_gp",
+  "note": "纯校准域信息定标（不使用 test）；应对 calib->test 场景分布漂移，把 k 估计的抽样不确定性计入区间宽度"
+}

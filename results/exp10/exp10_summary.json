@@ -1,0 +1,161 @@
+{
+  "exp": "exp10",
+  "date": "2026-09-27 17:17",
+  "n_test_scenes": 20,
+  "eq_compare": [
+    {
+      "eq": "chen-millero",
+      "rmse": 1.531491234905015,
+      "cover": 0.9595520641818486,
+      "width_mean": 6.87081803517456,
+      "n": 5983.0
+    },
+    {
+      "eq": "gsw",
+      "rmse": 1.5233460860893702,
+      "cover": 0.9602206251044626,
+      "width_mean": 6.87081803517456,
+      "n": 5983.0
+    },
+    {
+      "eq": "mackenzie",
+      "rmse": 1.5266567941672595,
+      "cover": 0.9603877653351162,
+      "width_mean": 6.87081803517456,
+      "n": 5983.0
+    }
+  ],
+  "eq_note": "frozen m_theta; cb/dcb_dz features shifted by grid eq-delta; grad_h kept at cm-basis (delta horizontal gradient negligible)",
+  "grid_compare": [
+    {
+      "grid": "refined",
+      "width_mean": 6.4987,
+      "width_thermocline": 8.0129,
+      "width_deep": 3.9763
+    },
+    {
+      "grid": "uniform100",
+      "width_mean": 5.5355,
+      "width_thermocline": 8.1263,
+      "width_deep": 3.9183
+    }
+  ],
+  "grid_interp_coverage_loss": [
+    {
+      "sid": 4,
+      "cov_direct": 0.9778481012658228,
+      "cov_grid_interp": 0.9778481012658228,
+      "u_c_gap_mean": 0.08181958754245287
+    },
+    {
+      "sid": 25,
+      "cov_direct": 0.9682539682539683,
+      "cov_grid_interp": 0.9682539682539683,
+      "u_c_gap_mean": 0.1863891395515644
+    },
+    {
+      "sid": 90,
+      "cov_direct": 0.9777777777777777,
+      "cov_grid_interp": 0.9777777777777777,
+      "u_c_gap_mean": 0.0764195231891492
+    }
+  ],
+  "seed_convergence": [
+    {
+      "n_seeds": 1,
+      "cover_mean": 0.9575103225102115,
+      "cover_std_across_seeds": NaN
+    },
+    {
+      "n_seeds": 2,
+      "cover_mean": 0.9579288363242245,
+      "cover_std_across_seeds": 0.00025466501419374953
+    },
+    {
+      "n_seeds": 3,
+      "cover_mean": 0.9608001422659365,
+      "cover_std_across_seeds": 0.0006741194962856925
+    },
+    {
+      "n_seeds": 4,
+      "cover_mean": 0.9615684321018374,
+      "cover_std_across_seeds": 0.0005650286456912052
+    },
+    {
+      "n_seeds": 5,
+      "cover_mean": 0.9623547505575567,
+      "cover_std_across_seeds": 0.0013538580142257637
+    },
+    {
+      "n_seeds": 6,
+      "cover_mean": 0.9630972963684263,
+      "cover_std_across_seeds": 0.0027705876727210656
+    },
+    {
+      "n_seeds": 7,
+      "cover_mean": 0.9631432639087656,
+      "cover_std_across_seeds": 0.002765237669351443
+    },
+    {
+      "n_seeds": 8,
+      "cover_mean": 0.96324076472422,
+      "cover_std_across_seeds": 0.0025930085431951147
+    },
+    {
+      "n_seeds": 9,
+      "cover_mean": 0.9630816041570416,
+      "cover_std_across_seeds": 0.0025979965248587623
+    },
+    {
+      "n_seeds": 10,
+      "cover_mean": 0.9638380411425592,
+      "cover_std_across_seeds": 0.002970339611262153
+    }
+  ],
+  "robust_by_subset": [
+    {
+      "subset": "season0",
+      "n": 1373,
+      "rmse": 1.3275431416367363,
+      "cover": 0.9839766933721777,
+      "width": 6.459780406721924
+    },
+    {
+      "subset": "season1",
+      "n": 1174,
+      "rmse": 1.5993173268867418,
+      "cover": 0.9454855195911414,
+      "width": 6.689279080727748
+    },
+    {
+      "subset": "season2",
+      "n": 2159,
+      "rmse": 1.6644381068052472,
+      "cover": 0.9379342288096341,
+      "width": 6.35047003416473
+    },
+    {
+      "subset": "season3",
+      "n": 1277,
+      "rmse": 1.5450545794542663,
+      "cover": 0.9655442443226312,
+      "width": 6.61205913935408
+    },
+    {
+      "subset": "region0",
+      "n": 103,
+      "rmse": 2.250512409956682,
+      "cover": 0.883495145631068,
+      "width": 6.732486832626697
+    },
+    {
+      "subset": "region1",
+      "n": 5880,
+      "rmse": 1.5392029581264823,
+      "cover": 0.9571428571428572,
+      "width": 6.493760258530585
+    }
+  ],
+  "report_template_scene": 4,
+  "elapsed_s": 25.37517547607422
+}
