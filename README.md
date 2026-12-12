@@ -5,6 +5,7 @@ Source code for reconstructing a four-dimensional ocean sound-speed field from s
 - `exp/` contains preprocessing, scene construction, model training, GP fitting, calibration, acceptance tests, baselines, ablations, and sensitivity experiments.
 - `exp/lib/` contains the shared numerical and data-processing routines.
 - `results/` contains the archived experiment outputs, summary metrics, and frozen calibration configurations.
+- `Figure_Source_Package/` contains the manuscript figure source data, standalone Python plotting scripts, individual subfigures, and final composite figures (Figs. 1–9).
 
 ## Environment
 
@@ -16,7 +17,7 @@ Python 3.12 is recommended. Install the experiment dependencies with `python -m 
 
 ## Experiment entry points
 
-The experiments require study data. This repository includes the code, trained checkpoint, and archived experiment outputs under `results/` (raw study data under `data/` is not included). Run the commands from the repository root using Windows PowerShell.
+The experiments require study data. This repository includes the code, trained checkpoint, archived experiment outputs under `results/`, and figure source materials under `Figure_Source_Package/` (raw study data under `data/` is not included). Run the commands from the repository root using Windows PowerShell.
 
 ```powershell
 python -m exp.exp0_pipeline

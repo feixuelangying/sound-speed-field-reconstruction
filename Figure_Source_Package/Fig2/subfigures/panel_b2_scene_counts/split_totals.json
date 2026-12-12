@@ -1,0 +1,6 @@
+{
+  "n_train": 309,
+  "n_calib": 75,
+  "n_test": 128,
+  "n_east_blocks": 8
+}

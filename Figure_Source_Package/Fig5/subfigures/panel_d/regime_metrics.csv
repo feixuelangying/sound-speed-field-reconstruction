@@ -1,0 +1,4 @@
+id,label,cov_w,cov_pw,rmse,mpiw,winkler
+internal,Internal (128 sc.),0.951654,0.951338,1.659410,6.454985,9.151219
+ctd_adhoc,CTD ad-hoc (32),0.943598,0.982583,1.219193,6.716690,10.067108
+ctd_anchor,CTD anchor (32),0.900765,0.973542,1.339130,6.732434,12.093780

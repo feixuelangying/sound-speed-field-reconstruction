@@ -1,0 +1,4 @@
+slice_tag,depth_m,mean_sound_speed_ms,anom_min_ms,anom_max_ms,vmax_plot_ms
+shallow,0.0,1537.5096,-3.3265,2.1773,6.5
+mid,125.0,1533.6928,-8.3856,4.6393,6.5
+deep,800.0,1483.3704,-2.2163,2.5328,6.5
